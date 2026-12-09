@@ -5,6 +5,10 @@
 Sơ đồ được chuyển và cập nhật từ [kiến trúc repo A tại `f5f233f`](https://github.com/PhucTruong11/lumilab/blob/f5f233f8dc2ee21934e6b77c740e7959fecb102a/docs/ARCHITECTURE.md). Các bước dưới đây mô tả code đang có ở B. [Contract API](CONTRACT.md)
 
 ```mermaid
+---
+config:
+  look: classic
+---
 flowchart LR
     UI[Web Lumi] --> API[Tutor API và xác thực phiên]
     API --> DB[(PostgreSQL và lượt đã lưu)]
