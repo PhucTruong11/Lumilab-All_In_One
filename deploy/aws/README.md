@@ -9,6 +9,10 @@ Tài liệu này hướng dẫn triển khai toàn diện hệ sinh thái LumiLa
 Hệ thống được thiết kế theo mô hình tách biệt hiệu năng cao và bảo mật:
 
 ```mermaid
+---
+config:
+  look: classic
+---
 flowchart LR
     User["Người dùng / Trình duyệt"]
     
